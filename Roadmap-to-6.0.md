@@ -12,4 +12,10 @@ This wiki is to document the features, processes, jobs for the upcoming 6.0 rele
     * Create API generator based on `qxcompiler`
     * Create test runner Maker for `qxcompiler`
 
-*
+* Integrate qookery.org ??
+
+* Integrate Theme Editor patches
+
+* Website refresh ??
+
+
