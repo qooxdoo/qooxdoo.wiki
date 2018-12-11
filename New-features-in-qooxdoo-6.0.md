@@ -3,4 +3,4 @@
 * Command line interface (CLI) to manage the compiler and the contrib system, among other things -> @cboulanger
 * Id-System -> @johnspackman
 * npm support for compiler toolchain and qooxdoo -> @hkollmann
-* api Viewer as contrib 
+* api viewer as contrib 
