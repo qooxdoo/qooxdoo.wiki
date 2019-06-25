@@ -7,11 +7,13 @@ This wiki is the beginnings of a brief for the new website.  Please keep discuss
 * Home
 * Blog
 * Documentation
-** Quick Start Guide
-** The Manual
-** API Documentation
+* * Quick Start Guide
+* * The Manual
+* * API Documentation
 * Download
-* Support
+* Community
+* * Gitter
+* * About Qooxdoo
 
 There is no "About Us" page listed above, on the assumption that the Home Page will list all the key features about the project and where it came from
 
@@ -30,6 +32,7 @@ Points to highlight:
 
 * Built In Tools - 100% Javascript toolchain and applications, including a Compiler, Interactive Playground, Demo Browser, and API Viewer
 
-* Over 10 years of history - hardly anything needs an update except when browsers change in backward-incompatible ways.
+* The "hidden gem" of browser development, Qooxdoo has been powering desktop grade applications for over 10 years.  Originally started by 1&1, Qooxdoo transformed into an entirely community lead Open Source project, operated by a non-profit foundation and is entirely based on the MIT license.   Qooxdoo has an incredibly stable API, with backwards compatibility a primary goal, hardly anything needs an update except when browsers change in backward-incompatible ways.
+
 
 # Styling
