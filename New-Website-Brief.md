@@ -5,7 +5,6 @@ This wiki is the beginnings of a brief for the new website.  Please keep discuss
 ## Navigation
 
 * Home
-* Blog
 * Documentation
 * * Quick Start Guide
 * * The Manual
@@ -14,6 +13,7 @@ This wiki is the beginnings of a brief for the new website.  Please keep discuss
 * Community
 * * Gitter
 * * About Qooxdoo
+* * Real life examples
 
 There is no "About Us" page listed above, on the assumption that the Home Page will list all the key features about the project and where it came from
 
@@ -34,5 +34,6 @@ Points to highlight:
 
 * The "hidden gem" of browser development, Qooxdoo has been powering desktop grade applications for over 10 years.  Originally started by 1&1, Qooxdoo transformed into an entirely community lead Open Source project, operated by a non-profit foundation and is entirely based on the MIT license.   Qooxdoo has an incredibly stable API, with backwards compatibility a primary goal, hardly anything needs an update except when browsers change in backward-incompatible ways.
 
+* Real life examples - used by ...
 
 # Styling
