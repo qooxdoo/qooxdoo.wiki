@@ -39,3 +39,9 @@ Points to highlight:
 * Real life examples - used by ...
 
 # Styling
+The designs of the competition is very uniform: https://reactjs.org/ https://dojo.io/ https://dojotoolkit.org/ https://vuejs.org/ https://angular.io/ https://www.meteor.com/
+Ember and Polymer stand out: https://emberjs.com/ https://www.polymer-project.org/
+
+Here's a screenshot of an earlier design:
+![Temporary design](https://user-images.githubusercontent.com/129568/60012336-96fbca80-9673-11e9-933d-d6483f514922.png)
+
