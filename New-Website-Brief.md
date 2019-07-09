@@ -7,8 +7,10 @@ This wiki is the beginnings of a brief for the new website.  Please keep discuss
 * Home
 * Documentation
 * * Quick Start Guide
+* * The Playground
 * * The Manual
 * * API Documentation
+* * Demos
 * Download
 * Community
 * * Gitter
