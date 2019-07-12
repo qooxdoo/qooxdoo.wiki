@@ -20,7 +20,7 @@ This wiki is the beginnings of a brief for the new website.  Please keep discuss
 There is no "About Us" page listed above, on the assumption that the Home Page will list all the key features about the project and where it came from
 
 ## Home Page
-Points to highlight:
+### Points to highlight:
 
 * Build rich, Single Page Applications using OO development, with no CSS or HTML required - Qooxdoo applications are cross platform, run on any browser or NodeJS, and can be coded in latest ES6 everywhere (including server and mobile)
 
@@ -37,6 +37,15 @@ Points to highlight:
 * The "hidden gem" of browser development, Qooxdoo has been powering desktop grade applications for over 10 years.  Originally started by 1&1, Qooxdoo transformed into an entirely community lead Open Source project, operated by a non-profit foundation and is entirely based on the MIT license.   Qooxdoo has an incredibly stable API, with backwards compatibility a primary goal, hardly anything needs an update except when browsers change in backward-incompatible ways.
 
 * Real life examples - used by ...
+
+### Other points to mention:
+* Advanced property mechanism with binding and forms.
+* Baked in support for Promises
+* Webfonts
+* Package manager
+* Annotations
+* Automatic Memory Management
+
 
 # Styling
 The designs of the competition is very uniform: https://reactjs.org/ https://dojo.io/ https://dojotoolkit.org/ https://vuejs.org/ https://angular.io/ https://www.meteor.com/
