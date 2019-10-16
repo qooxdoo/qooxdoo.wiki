@@ -1,1 +1,1 @@
-Welcome to the qooxdoo wiki!
+Please don't use this Wiki - there are other forms of documentation
