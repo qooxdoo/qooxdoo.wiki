@@ -1,0 +1,1 @@
+`{@link xxx}` => https://jsdoc.app/about-namepaths.html
