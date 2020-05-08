@@ -1,1 +1,2 @@
 * qx.event.message.Bus#subscribe now throws an Error on passing invalid parameters (instead of returning false)
+* qx.event.message.Bus now accepts a regular expression as topic. This might be a breaking change if and only if you have been using message names that start and end with a slash "/", which is unlikely. The reason is that regexps are cast to string to be stored as a topic.
