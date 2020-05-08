@@ -1,0 +1,1 @@
+* qx.event.message.Bus#subscribe now throws an Error on passing invalid parameters (instead of returning false)
